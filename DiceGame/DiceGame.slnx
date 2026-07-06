@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="DiceGame.vcxproj" Id="88707aa3-59a9-4b7a-b6aa-ffcb89c6cefd" />
+</Solution>
